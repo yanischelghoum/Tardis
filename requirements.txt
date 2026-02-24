@@ -1,6 +1,16 @@
+# Manipulation et calcul
 pandas
 numpy
+
+# Visualisation
 matplotlib
 seaborn
+
+# Machine Learning
 scikit-learn
+
+# Interface Dashboard
 streamlit
+
+# Qualité de code
+ruff
