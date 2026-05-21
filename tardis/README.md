@@ -1,4 +1,4 @@
-## Project Name : 
+## Project Name :
 
 Tardis
 
@@ -8,9 +8,9 @@ The TARDIS project is a mission carried out for the SNCF data analysis service. 
 
 The project results in the creation of an interactive Streamlit dashboard, allowing users to visualize traffic statistics and estimate the potential delay of their journey.
 
-## Installation : 
+## Installation :
 
---1-- 
+--1--
 
 git clone git@github.com:EpitechBachelorPromo2028/B-DAT-200-STG-2-1-tardis-6.git
 

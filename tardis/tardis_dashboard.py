@@ -4,6 +4,9 @@ import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
 import streamlit as st
+from pathlib import Path
+
+HERE = Path(__file__).parent
 
 st.set_page_config(
     page_title="TARDIS — Retards SNCF",
@@ -12,12 +15,12 @@ st.set_page_config(
 
 @st.cache_data
 def load_data():
-    return pd.read_csv("data/cleaned_dataset.csv", parse_dates=["date"])
+    return pd.read_csv(HERE / "data/cleaned_dataset.csv", parse_dates=["date"])
 
 
 @st.cache_resource
 def load_model():
-    return joblib.load("notebooks/model.joblib")
+    return joblib.load(HERE / "notebooks/model.joblib")
 
 
 df = load_data()
